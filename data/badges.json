@@ -1,0 +1,43 @@
+{
+  "customBadges": {
+    "user_1771417685649_o7knqdnbj": [
+      {
+        "name": "Developer",
+        "icon": "🐧",
+        "color": "#667eea"
+      },
+      {
+        "name": "My bini Elaina",
+        "icon": "💓",
+        "color": "#FFD700"
+      },
+      {
+        "name": "coding",
+        "icon": "🍀",
+        "color": "#667eea"
+      },
+      {
+        "name": "Termux/Linux",
+        "icon": "🐧",
+        "color": "#667eea"
+      },
+      {
+        "name": "i love fish it",
+        "icon": "💓",
+        "color": "#667eea"
+      },
+      {
+        "name": "Villain",
+        "icon": "😈",
+        "color": "#667eea"
+      }
+    ]
+  },
+  "badgeColors": {
+    "gold": "#FFD700",
+    "silver": "#C0C0C0",
+    "bronze": "#CD7F32",
+    "platinum": "#E5E4E2",
+    "diamond": "#B9F2FF"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "posts": [
+    {
+      "id": "post_1779831222944_281a2e0163ef",
+      "userId": "user_1771417685649_o7knqdnbj",
+      "username": "aris",
+      "mediaArray": [
+        {
+          "mediaUrl": "/uploads/images/media-1779831222943-62b22c91aca8e680.jpg",
+          "mediaType": "image"
+        }
+      ],
+      "mediaUrl": "/uploads/images/media-1779831222943-62b22c91aca8e680.jpg",
+      "mediaType": "image",
+      "caption": "",
+      "likes": [],
+      "comments": [],
+      "isPrivate": false,
+      "musicUrl": null,
+      "musicName": null,
+      "createdAt": "2026-05-26T21:33:42.944Z"
+    },
+    {
+      "id": "post_1779831191356_2a0c7fdc4566",
+      "userId": "user_1771417685649_o7knqdnbj",
+      "username": "aris",
+      "mediaArray": [
+        {
+          "mediaUrl": "/uploads/images/media-1779831191326-0cd2e2d29ec3db35.jpg",
+          "mediaType": "image"
+        }
+      ],
+      "mediaUrl": "/uploads/images/media-1779831191326-0cd2e2d29ec3db35.jpg",
+      "mediaType": "image",
+      "caption": "",
+      "likes": [],
+      "comments": [],
+      "isPrivate": false,
+      "musicUrl": null,
+      "musicName": null,
+      "createdAt": "2026-05-26T21:33:11.356Z"
+    },
+    {
+      "id": "post_1779831164403_5a00b49b0d85",
+      "userId": "user_1771417685649_o7knqdnbj",
+      "username": "aris",
+      "mediaArray": [
+        {
+          "mediaUrl": "/uploads/images/media-1779831164402-f4137c0758ecba40.jpg",
+          "mediaType": "image"
+        }
+      ],
+      "mediaUrl": "/uploads/images/media-1779831164402-f4137c0758ecba40.jpg",
+      "mediaType": "image",
+      "caption": "",
+      "likes": [],
+      "comments": [],
+      "isPrivate": false,
+      "musicUrl": null,
+      "musicName": null,
+      "createdAt": "2026-05-26T21:32:44.403Z"
+    },
+    {
+      "id": "post_1779831134893_f90663dbffed",
+      "userId": "user_1771417685649_o7knqdnbj",
+      "username": "aris",
+      "mediaArray": [
+        {
+          "mediaUrl": "/uploads/images/media-1779831134892-e519a38c49135ef6.jpg",
+          "mediaType": "image"
+        }
+      ],
+      "mediaUrl": "/uploads/images/media-1779831134892-e519a38c49135ef6.jpg",
+      "mediaType": "image",
+      "caption": "",
+      "likes": [],
+      "comments": [],
+      "isPrivate": false,
+      "musicUrl": null,
+      "musicName": null,
+      "createdAt": "2026-05-26T21:32:14.893Z"
+    },
+    {
+      "id": "post_1779830999784_eca2aba2956e",
+      "userId": "user_1771417685649_o7knqdnbj",
+      "username": "aris",
+      "mediaArray": [
+        {
+          "mediaUrl": "/uploads/images/media-1779830999688-03b6c025d23c30bb.jpg",
+          "mediaType": "image"
+        }
+      ],
+      "mediaUrl": "/uploads/images/media-1779830999688-03b6c025d23c30bb.jpg",
+      "mediaType": "image",
+      "caption": "",
+      "likes": [],
+      "comments": [],
+      "isPrivate": false,
+      "musicUrl": null,
+      "musicName": null,
+      "createdAt": "2026-05-26T21:29:59.784Z"
+    },
+    {
+      "id": "post_1779830682742_86e3a6d320eb",
+      "userId": "user_1771417685649_o7knqdnbj",
+      "username": "aris",
+      "mediaArray": [
+        {
+          "mediaUrl": "/uploads/images/media-1779830682717-724bf81a8568d517.jpg",
+          "mediaType": "image"
+        }
+      ],
+      "mediaUrl": "/uploads/images/media-1779830682717-724bf81a8568d517.jpg",
+      "mediaType": "image",
+      "caption": "",
+      "likes": [],
+      "comments": [],
+      "isPrivate": false,
+      "musicUrl": null,
+      "musicName": null,
+      "createdAt": "2026-05-26T21:24:42.742Z"
+    },
+    {
+      "id": "post_1779831242085_81db55cfb336",
+      "userId": "user_1771417685649_o7knqdnbj",
+      "username": "aris",
+      "mediaArray": [
+        {
+          "mediaUrl": "/uploads/images/media-1779831242084-91507d5e233e552a.jpg",
+          "mediaType": "image"
+        }
+      ],
+      "mediaUrl": "/uploads/images/media-1779831242084-91507d5e233e552a.jpg",
+      "mediaType": "image",
+      "caption": "",
+      "likes": [],
+      "comments": [],
+      "isPrivate": false,
+      "musicUrl": null,
+      "musicName": null,
+      "createdAt": "2026-05-26T21:34:02.085Z"
+    }
+  ],
+  "comments": [],
+  "likes": [],
+  "favorites": []
+}
